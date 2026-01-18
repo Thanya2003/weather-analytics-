@@ -1,0 +1,1 @@
+export { DetailedView } from './DetailedView';
